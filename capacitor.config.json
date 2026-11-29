@@ -1,0 +1,8 @@
+{
+  "appId": "ru.maxcio.flipandflow",
+  "appName": "FLIP & FLOW",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#101827"
+  }
+}
